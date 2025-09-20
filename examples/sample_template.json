@@ -1,0 +1,15 @@
+{
+  "name": "Sample Dental Template",
+  "output_type": "csv",
+  "fields": [
+    {"header": "Procedure Code", "source": "code"},
+    {"header": "Code Type", "source": "code_type"},
+    {"header": "Description", "source": "description"},
+    {"header": "Fee Type", "source": "fee_type"},
+    {"header": "Amount", "source": "amount", "format": "currency"},
+    {"header": "Currency", "source": "currency"},
+    {"header": "Payer", "source": "payer", "default": "Unknown"},
+    {"header": "Region", "source": "region", "default": "N/A"},
+    {"header": "Confidence", "source": "confidence"}
+  ]
+}
